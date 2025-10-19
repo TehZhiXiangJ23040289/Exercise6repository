@@ -1,0 +1,25 @@
+* {font-family: calabri, sans-serif;}
+* {color : #483500;}
+
+.headerfooter {
+    display: flex;
+    align-items: center; 
+    gap: 15px;             
+    padding: 10px 20px;
+}
+
+.headerfooter h1 {
+    font-size: 22px;
+    margin: 0;  
+}
+
+body {
+    margin: 0;
+}
+
+header, footer
+{
+width: 100%;
+background-color:rgb(255, 206, 108);
+padding: 16px;
+}
